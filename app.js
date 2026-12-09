@@ -9,7 +9,7 @@ const formatValue = (label, value) => {
   return value;
 };
 // 画像キャッシュ対策：内容を差し替えたら IMG_VERSION を上げる（index.html の ?v= も同じ値にそろえる）
-const IMG_VERSION = '20261209-1';
+const IMG_VERSION = '20261209-2';
 const imagePath = (event, file) =>
   file.startsWith('http') ? file : `assets/events/${event.id}/${file}?v=${IMG_VERSION}`;
 // 文章中のURLをリンク化して要素へ追加する（備考などのテキスト欄用）
@@ -115,6 +115,12 @@ if (upcoming.length && noticeSection && noticeList) {
   }
 }
 
+// スマホ幅では一覧表の列を番号・イベント名・開催場所・期間に絞る（他は詳細カードで見られる）
+const MOBILE_HIDE_COLUMNS = new Set(['公式ページ', 'グッズ', '通販', '期間（開始）', '期間（終了）', '特典', '場所（詳細）', '備考']);
+const mdOf = (dateStr) => {
+  const m = /^\d{4}-(\d{2})-(\d{2})$/.exec(dateStr);
+  return m ? `${Number(m[1])}/${Number(m[2])}` : dateStr;
+};
 for (const event of current) {
   const tr = document.createElement('tr');
   for (const column of columns) {
@@ -127,6 +133,17 @@ for (const event of current) {
       a.href = `#event-${event.id}`;
       a.textContent = value;
       td.append(a);
+      const official = event.fields['公式ページ'];
+      if (official?.startsWith('http')) {
+        const mark = document.createElement('a');
+        mark.className = 'official-mark';
+        mark.href = official;
+        mark.target = '_blank';
+        mark.rel = 'noreferrer';
+        mark.textContent = '↗';
+        mark.setAttribute('aria-label', '公式ページ');
+        td.append(mark);
+      }
     } else if ((column === '公式ページ' || column === '通販') && raw?.startsWith('http')) {
       const a = document.createElement('a');
       a.className = 'url-link';
@@ -144,8 +161,15 @@ for (const event of current) {
     } else {
       appendLinkedText(td, value);
     }
+    if (MOBILE_HIDE_COLUMNS.has(column)) td.classList.add('col-mobile-hide');
     tr.append(td);
   }
+  const periodTd = document.createElement('td');
+  periodTd.className = 'col-mobile-only';
+  const start = formatValue('期間（開始）', event.fields['期間（開始）']);
+  const end = formatValue('期間（終了）', event.fields['期間（終了）']);
+  periodTd.textContent = start && end ? `${mdOf(start)}〜${mdOf(end)}` : mdOf(start) || mdOf(end) || '未定';
+  tr.append(periodTd);
   rows.append(tr);
 }
 

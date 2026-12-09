@@ -56,3 +56,16 @@ footer{color:#a8bed2;position:relative;min-height:100px;padding-right:95px}foote
 @media(max-width:760px){.update-date{right:12px;bottom:114px}.update-date::after{right:26px;bottom:-5px}}
 .cell-long{min-width:170px}
 .cell-clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
+/* スマホ幅の一覧表：列を番号・イベント名・開催場所・期間に絞る（2026-12-09） */
+.col-mobile-only{display:none}
+.official-mark{display:none}
+@media(max-width:760px){
+  table{min-width:0}
+  .table-scroll{margin-right:0}
+  .scroll-note{display:none}
+  th.col-mobile-hide,td.col-mobile-hide{display:none}
+  th.col-mobile-only,td.col-mobile-only{display:table-cell;white-space:nowrap}
+  .official-mark{display:inline;margin-left:5px;color:#79d2ff;text-decoration:none}
+  th,td{padding:10px 8px}
+}
