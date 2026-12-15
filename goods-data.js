@@ -14,10 +14,24 @@ window.GOODS_DATA = {
         "備考": "ギター担当。表情パーツ：「真剣顔」「Wink顔」「泣き顔」。オプションパーツ：「ギター」「ピック」「ビール」。プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm。販売元：グッドスマイルカンパニー。予約締切はグッドスマイルカンパニー公式ショップの受付期間（2026年12月23日23:59まで）。"
       },
       "images": {
-        "main": ["main.jpg"],
-        "extras": ["item-1.jpg", "item-2.jpg", "item-3.jpg", "item-4.jpg", "item-5.jpg", "item-6.jpg", "item-7.jpg", "item-8.jpg"],
+        "main": [
+          "main.jpg"
+        ],
+        "extras": [
+          "item-1.jpg",
+          "item-2.jpg",
+          "item-3.jpg",
+          "item-4.jpg",
+          "item-5.jpg",
+          "item-6.jpg",
+          "item-7.jpg",
+          "item-8.jpg"
+        ],
         "bonuses": [
-          { "file": "bonus-1.jpg", "label": "グッドスマイルカンパニー公式ショップ：アクリルスタンド" }
+          {
+            "file": "bonus-1.jpg",
+            "label": "グッドスマイルカンパニー公式ショップ：アクリルスタンド"
+          }
         ]
       }
     },
@@ -33,10 +47,24 @@ window.GOODS_DATA = {
         "備考": "ドラム担当。表情パーツ：「笑顔」「自信顔」「ウインク顔」。オプションパーツ：「ドラムセット」「イス」「座り下半身パーツ」。プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm。販売元：グッドスマイルカンパニー。予約締切はグッドスマイルカンパニー公式ショップの受付期間（2026年12月23日23:59まで）。"
       },
       "images": {
-        "main": ["main.jpg"],
-        "extras": ["item-1.jpg", "item-2.jpg", "item-3.jpg", "item-4.jpg", "item-5.jpg", "item-6.jpg", "item-7.jpg", "item-8.jpg"],
+        "main": [
+          "main.jpg"
+        ],
+        "extras": [
+          "item-1.jpg",
+          "item-2.jpg",
+          "item-3.jpg",
+          "item-4.jpg",
+          "item-5.jpg",
+          "item-6.jpg",
+          "item-7.jpg",
+          "item-8.jpg"
+        ],
         "bonuses": [
-          { "file": "bonus-1.jpg", "label": "グッドスマイルカンパニー公式ショップ：アクリルスタンド" }
+          {
+            "file": "bonus-1.jpg",
+            "label": "グッドスマイルカンパニー公式ショップ：アクリルスタンド"
+          }
         ]
       }
     },
@@ -52,10 +80,23 @@ window.GOODS_DATA = {
         "備考": "キーボード担当。表情パーツ：「すまし顔」「笑顔」「不機嫌顔」。オプションパーツ：「キーボード」「若様」「ダンボール箱（中台紙）」。プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm。販売元：グッドスマイルカンパニー。予約締切はグッドスマイルカンパニー公式ショップの受付期間（2026年12月23日23:59まで）。"
       },
       "images": {
-        "main": ["main.jpg"],
-        "extras": ["item-1.jpg", "item-2.jpg", "item-3.jpg", "item-4.jpg", "item-5.jpg", "item-6.jpg", "item-7.jpg"],
+        "main": [
+          "main.jpg"
+        ],
+        "extras": [
+          "item-1.jpg",
+          "item-2.jpg",
+          "item-3.jpg",
+          "item-4.jpg",
+          "item-5.jpg",
+          "item-6.jpg",
+          "item-7.jpg"
+        ],
         "bonuses": [
-          { "file": "bonus-1.jpg", "label": "グッドスマイルカンパニー公式ショップ：アクリルスタンド" }
+          {
+            "file": "bonus-1.jpg",
+            "label": "グッドスマイルカンパニー公式ショップ：アクリルスタンド"
+          }
         ]
       }
     },
@@ -71,10 +112,24 @@ window.GOODS_DATA = {
         "備考": "ベース担当。表情パーツ：「真剣顔」「微笑顔」「笑顔」。オプションパーツ：「ベース」「缶ビール」「缶ビール6本セット」。プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm。販売元：グッドスマイルカンパニー。予約締切はグッドスマイルカンパニー公式ショップの受付期間（2026年12月23日23:59まで）。"
       },
       "images": {
-        "main": ["main.jpg"],
-        "extras": ["item-1.jpg", "item-2.jpg", "item-3.jpg", "item-4.jpg", "item-5.jpg", "item-6.jpg", "item-7.jpg", "item-8.jpg"],
+        "main": [
+          "main.jpg"
+        ],
+        "extras": [
+          "item-1.jpg",
+          "item-2.jpg",
+          "item-3.jpg",
+          "item-4.jpg",
+          "item-5.jpg",
+          "item-6.jpg",
+          "item-7.jpg",
+          "item-8.jpg"
+        ],
         "bonuses": [
-          { "file": "bonus-1.jpg", "label": "グッドスマイルカンパニー公式ショップ：アクリルスタンド" }
+          {
+            "file": "bonus-1.jpg",
+            "label": "グッドスマイルカンパニー公式ショップ：アクリルスタンド"
+          }
         ]
       }
     },
@@ -89,8 +144,16 @@ window.GOODS_DATA = {
         "備考": "プライズ（景品）ぬいぐるみシリーズ。全5種。全高約120mm。オーバーサイズの洋服を着たキャラクターたちの、普段は見せないカジュアルなスタイルを切り取ったぬいぐるみです。リンク先はブシロードプライズ公式の景品情報ページ。"
       },
       "images": {
-        "main": ["main.jpg"],
-        "extras": ["item-1.jpg", "item-2.jpg", "item-3.jpg", "item-4.jpg", "item-5.jpg"]
+        "main": [
+          "main.jpg"
+        ],
+        "extras": [
+          "item-1.jpg",
+          "item-2.jpg",
+          "item-3.jpg",
+          "item-4.jpg",
+          "item-5.jpg"
+        ]
       }
     },
     {
@@ -104,8 +167,20 @@ window.GOODS_DATA = {
         "備考": "プライズ（景品）フィギュアシリーズ。全5種。サイズ約80mm。“怪獣風”にデフォルメしたコレクションフィギュアで、フロッキー素材やクリアパーツを使用。リンク先はブシロードプライズ公式の景品情報ページ。"
       },
       "images": {
-        "main": ["main.jpg"],
-        "extras": ["item-1.jpg", "item-2.jpg", "item-3.jpg", "item-4.jpg", "item-5.jpg", "item-6.jpg", "item-7.jpg", "item-8.jpg", "item-9.jpg"]
+        "main": [
+          "main.jpg"
+        ],
+        "extras": [
+          "item-1.jpg",
+          "item-2.jpg",
+          "item-3.jpg",
+          "item-4.jpg",
+          "item-5.jpg",
+          "item-6.jpg",
+          "item-7.jpg",
+          "item-8.jpg",
+          "item-9.jpg"
+        ]
       }
     },
     {
@@ -119,8 +194,29 @@ window.GOODS_DATA = {
         "備考": "パーツを組み合わせて楽しめる多層構造の立体的アクリルスタンドシリーズ。全9種：井芹仁菜／河原木桃香／安和すばる／海老塚智／ルパ／ヒナ／リン／ナナ／アイ。胴体・小物・足・台座の4パーツで構成され、組み立てると立体的に見える新しいタイプのアクリルスタンドです。作画はまどか零六。素材：アクリル。リンク先はグルーヴガレージ公式のガールズバンドクライ作品タグページ（各商品の詳細・予約リンクあり）。その他の画像は、前半（item-1〜9）が各キャラクターの組立イメージ、後半（item-10〜18）が同じ順のパーツシートです。"
       },
       "images": {
-        "main": ["main.jpg"],
-        "extras": ["item-1.jpg", "item-2.jpg", "item-3.jpg", "item-4.jpg", "item-5.jpg", "item-6.jpg", "item-7.jpg", "item-8.jpg", "item-9.jpg", "item-10.jpg", "item-11.jpg", "item-12.jpg", "item-13.jpg", "item-14.jpg", "item-15.jpg", "item-16.jpg", "item-17.jpg", "item-18.jpg"]
+        "main": [
+          "main.jpg"
+        ],
+        "extras": [
+          "item-1.jpg",
+          "item-2.jpg",
+          "item-3.jpg",
+          "item-4.jpg",
+          "item-5.jpg",
+          "item-6.jpg",
+          "item-7.jpg",
+          "item-8.jpg",
+          "item-9.jpg",
+          "item-10.jpg",
+          "item-11.jpg",
+          "item-12.jpg",
+          "item-13.jpg",
+          "item-14.jpg",
+          "item-15.jpg",
+          "item-16.jpg",
+          "item-17.jpg",
+          "item-18.jpg"
+        ]
       }
     },
     {
@@ -134,8 +230,37 @@ window.GOODS_DATA = {
         "備考": "全2種：トゲナシトゲアリ／ダイヤモンドダスト。エレキギターのデタッチャブルネック（ボルトオンネック）とボディとの結合に使用されるネックジョイントプレートに、高精度のレーザーで刻印を施しボールチェーンを付けたアクセサリーです。サイズ：約W51mm×H64mm、素材：ステンレス。サイズと材質は標準的なネックジョイントプレートに準拠しているため、実際にギターへ取り付けて使用することも可能です（交換する際は楽器店・リペアショップへ相談するよう公式ページで案内されています）。リンク先はグルーヴガレージ公式のガールズバンドクライ作品タグページ。"
       },
       "images": {
-        "main": ["main.jpg"],
-        "extras": ["item-1.jpg", "item-2.jpg"]
+        "main": [
+          "main.jpg"
+        ],
+        "extras": [
+          "item-1.jpg",
+          "item-2.jpg"
+        ]
+      }
+    },
+    {
+      "id": "chillfigg-relax",
+      "fields": {
+        "商品名": "CHILLfigg Relax ガールズバンドクライ Tシャツ ver. 5個入りBOX",
+        "発売時期": "2027年5月発売予定",
+        "価格": "15,000円（税込）",
+        "メーカー": "VISION",
+        "予約・販売ページ": "https://www.amiami.jp/top/detail/detail?scode=GOODS-04921760",
+        "備考": "トレーディングフィギュア「CHILLfigg Relax」にガールズバンドクライがラインナップ。トゲナシトゲアリのメンバーがTシャツ姿の座りポーズで登場。全5種：井芹仁菜／河原木桃香／安和すばる／海老塚智／ルパ。単品はブラインド仕様で各3,000円（税込）、1BOX（5個入り）購入で全5種揃います。プラスチック製 塗装済み完成品・ノンスケール・専用台座付属・全高：約90mm。ジオラマや他小物は付属しません。リンク先はあみあみの商品ページ（販売価格13,500円・10%OFFで予約受付中）。"
+      },
+      "images": {
+        "main": [
+          "main.jpg"
+        ],
+        "extras": [
+          "item-1.jpg",
+          "item-2.jpg",
+          "item-3.jpg",
+          "item-4.jpg",
+          "item-5.jpg",
+          "item-6.jpg"
+        ]
       }
     }
   ]
